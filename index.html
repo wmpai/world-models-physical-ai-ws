@@ -62,6 +62,14 @@
   @media(min-width:720px){.hero h1{white-space:nowrap}}
   .hero h1 .accent{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
   .hero .lede{margin-top:18px;font-size:clamp(1.05rem,2vw,1.32rem);color:var(--ondark);max-width:none;line-height:1.5}
+  .venue{position:relative;z-index:2;display:inline-flex;align-items:center;gap:14px;margin-top:28px;padding:12px 20px 12px 14px;border:1px solid rgba(34,211,238,.45);border-radius:14px;background:rgba(34,211,238,.08);color:var(--ondark);transition:.18s}
+  .venue:hover{border-color:var(--cyan);background:rgba(34,211,238,.14)}
+  .venue .pin{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--cyan);color:#06131a}
+  .venue .pin svg{width:20px;height:20px}
+  .venue .where{display:flex;flex-direction:column;line-height:1.3}
+  .venue .where small{font-family:'Space Grotesk',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+  .venue .where b{font-family:'Space Grotesk',sans-serif;font-size:1.18rem;font-weight:600;color:var(--light)}
+  .venue .where span{font-size:.92rem;color:var(--ondark-mut)}
   .hero .meta{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--ondark-mut);font-size:.98rem}
   .hero .meta b{color:var(--ondark);font-weight:600}
   .hero .meta .dot{color:var(--cyan);font-size:.7em;vertical-align:middle}
@@ -330,9 +338,13 @@
         <circle cx="9.5" cy="18.5" r="0.1" fill="#22d3ee"/>
       </svg>
     </div>
-    <span class="eyebrow on-dark">NeurIPS 2026 Workshop · Sydney, Australia · Fri, Dec 11, 2026 · 8:00 AM – 5:00 PM AEDT</span>
+    <span class="eyebrow on-dark">NeurIPS 2026 Workshop · ICC Sydney, C4.1 · Fri, Dec 11, 2026 · 8:00 AM – 5:00 PM AEDT</span>
     <h1>World Models in <span class="accent">Physical AI</span></h1>
     <p class="lede">Learned models that simulate, plan, and act in the real world — bringing together generative modeling, reinforcement learning, robotics, computer vision, autonomous driving, and simulation.</p>
+    <a class="venue" href="https://neurips.cc/virtual/2026/loc/sydney/workshop/137511" target="_blank" rel="noopener" aria-label="Workshop location: Room C4.1, Convention Centre, Level 4, ICC Sydney. Opens the NeurIPS workshop page.">
+      <span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <span class="where"><small>Location</small><b>Room C4.1</b><span>Convention Centre, Level 4 · ICC Sydney</span></span>
+    </a>
     <div class="news has-challenges" id="challenges" role="region" aria-label="Co-located challenges">
       <div class="challenges-head"><span class="news-tag">Co-located Challenges</span> <b>Results and winners to be announced at the workshop.</b></div>
       <ul class="challenge-grid" aria-label="Co-located challenges">
@@ -465,8 +477,8 @@
         <div class="talk-body">
           <a class="nm" href="https://maxjiang.ml/" target="_blank" rel="noopener">Max Jiang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
           <div class="af">Staff Research Scientist, Waymo</div>
-          <h3 class="talk-title">Talk title to be announced</h3>
-          <p class="talk-abstract">Abstract coming soon.</p>
+          <h3 class="talk-title">Closing the policy-simulation-evaluation autonomy loop with multimodal world action models</h3>
+          <p class="talk-abstract">Looped environments have presented themselves as an extremely promising avenue for recursive self-improvement across a range of vertical tasks, from frontier model development across coding and math/science domains to the autonomy stack. The core of the autonomy loop for physical intelligence involves three components, including the action policy, simulation and evaluation. In this talk, I will share recent advancements in the next generation Waymo World Model that unifies all components of the autonomy loop in a multimodal world action model and discuss the vast opportunities enabled by this new world modeling paradigm.</p>
         </div>
       </article>
       <article class="talk">
@@ -483,6 +495,15 @@
         <div class="talk-body">
           <a class="nm" href="https://janericlenssen.github.io/" target="_blank" rel="noopener">Jan Eric Lenssen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
           <div class="af">Professor, Saarland University &amp; MPI-INF</div>
+          <h3 class="talk-title">Tokenizing the 3D World</h3>
+          <p class="talk-abstract">World models need a representation of the state of an environment that can be decoded, modified, and advanced in time. Current approaches store this state either as frame-aligned latents of images or as explicit 3D structures such as Gaussians. Frame-aligned latents on one hand are tied to the observed view, are highly redundant, and grow with video length, which makes state changes incredibly inefficient and difficult. Explicit 3D representations on the other hand are costly or impossible to generate and hard to connect to learned dynamics. In this talk, I will discuss what representation learning can contribute to world modelling to find the optimal trade-off between both paradigms. I will talk about our recent works in 3D representation learning, introducing compact sets of unordered tokens as an alternative scene state, which can be generated and edited efficiently, building a foundation for future, scalable world models in physical AI.</p>
+        </div>
+      </article>
+      <article class="talk">
+        <div class="talk-photo"><img class="avatar" src="photos/elahe_arani.jpg" alt="Elahe Arani" loading="lazy" referrerpolicy="no-referrer" data-initials="EA" onerror="avFallback(this)"></div>
+        <div class="talk-body">
+          <a class="nm" href="https://sites.google.com/view/elahe-arani" target="_blank" rel="noopener">Elahe Arani <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <div class="af">Director of AI, Wayve</div>
           <h3 class="talk-title">Talk title to be announced</h3>
           <p class="talk-abstract">Abstract coming soon.</p>
         </div>
@@ -497,6 +518,7 @@
     <div class="sec-head">
       <span class="eyebrow">Program</span>
       <h2>Tentative schedule</h2>
+      <p>Friday, December 11, 2026 · 8:00 AM – 5:00 PM AEDT · <strong>Room C4.1</strong>, Convention Centre, Level 4, ICC Sydney.</p>
     </div>
     <div class="sched">
       <div class="slot"><div class="time">08:30</div><div><h4>Opening remarks</h4></div></div>
@@ -615,7 +637,7 @@
         <div class="tl key"><span class="node"></span><div class="date">September 29, 2026</div><div class="lbl">Author notification</div></div>
         <div class="tl key"><span class="node"></span><div class="date"><time datetime="2026-10-05">October 5, 2026</time></div><div class="lbl"><a href="https://huggingface.co/spaces/nvidia/AV-Causal-Scenario-Retrieval-Challenge" target="_blank" rel="noopener" style="color:#0e8ba3;font-weight:600;text-decoration:underline;text-underline-offset:3px">AV Causal Scenario Retrieval Challenge</a> opens for participation</div></div>
         <div class="tl"><span class="node"></span><div class="date">November 2026</div><div class="lbl">Camera-ready &amp; final posters</div></div>
-        <div class="tl key"><span class="node"></span><div class="date">Friday, December 11, 2026</div><div class="lbl">Workshop day · Sydney</div></div>
+        <div class="tl key"><span class="node"></span><div class="date">Friday, December 11, 2026</div><div class="lbl">Workshop day · Room C4.1, Convention Centre, ICC Sydney</div></div>
       </div>
       <div class="dates-note">
         <h3>Submissions at a glance</h3>
@@ -898,7 +920,7 @@
           <span class="mark"><svg viewBox="0 0 32 32"><path d="M4 20c4-6 8 6 12 0s8-6 12 0" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round"/><circle cx="23" cy="11" r="2" fill="#8b83f0"/></svg></span>
           World Models in Physical AI
         </div>
-        <p>A one-day NeurIPS 2026 workshop on learned models of physical-world dynamics for embodied AI.<br>Friday, December 11, 2026 · 8:00 AM – 5:00 PM AEDT · Sydney, Australia.</p>
+        <p>A one-day NeurIPS 2026 workshop on learned models of physical-world dynamics for embodied AI.<br>Friday, December 11, 2026 · 8:00 AM – 5:00 PM AEDT · Room C4.1, Convention Centre, ICC Sydney, Australia.</p>
       </div>
       <div>
         <h4>Explore</h4>
